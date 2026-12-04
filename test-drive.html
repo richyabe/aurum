@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Test Drive | Aurum Motors</title>
+  <meta name="description" content="Reserve a private test drive appointment at the Aurum Motors Beverly Hills showroom. Choose your date and time.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurum Motors">
+  <meta property="og:title" content="Book a Test Drive | Aurum Motors">
+  <meta property="og:description" content="Reserve a private test drive appointment at the Aurum Motors Beverly Hills showroom. Choose your date and time.">
+  <meta property="og:image" content="assets/img/hero-poster.webp">
+  <meta property="og:url" content="test-drive.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <noscript><style>
+    .preloader, .page-veil { display: none !important; }
+    [data-reveal], .section-head { opacity: 1 !important; transform: none !important; }
+    .kicker::before, .gold-rule { transform: scaleX(1) !important; }
+    .t-slide { position: static !important; opacity: 1 !important; transform: none !important; margin-bottom: 40px; }
+    .t-track { min-height: 0 !important; }
+    .t-controls { display: none; }
+  </style></noscript>
+</head>
+<body class="page-enter" data-page="">
+  <script>try{if(sessionStorage.getItem('aurum-seen')!=='1')document.body.classList.add('is-loading')}catch(e){}</script>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__mark" viewBox="0 0 64 64">
+        <path d="M32 12 47 52h-7.4l-2.8-7.6H27.2L24.4 52H17L32 12Zm0 13.6-4.2 11.8h8.4L32 25.6Z"/>
+        <rect x="2" y="2" width="60" height="60" rx="12"/>
+      </svg>
+      <div class="preloader__word" aria-label="Aurum Motors">
+        <span style="--i:0">A</span><span style="--i:1">U</span><span style="--i:2">R</span><span style="--i:3">U</span><span style="--i:4">M</span><span style="--i:5">&nbsp;</span><span style="--i:6">M</span><span style="--i:7">O</span><span style="--i:8">T</span><span style="--i:9">O</span><span style="--i:10">R</span><span style="--i:11">S</span>
+      </div>
+      <div class="preloader__bar"><i></i></div>
+    </div>
+  </div>
+
+
+  <div class="page-veil" id="pageVeil" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Aurum Motors — home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#c9a24b" stroke-opacity=".55"/>
+          <path d="M32 12 47 52h-7.4l-2.8-7.6H27.2L24.4 52H17L32 12Zm0 13.6-4.2 11.8h8.4L32 25.6Z" fill="#c9a24b"/>
+        </svg>
+        <span class="brand-text">Aurum<em>Motors</em></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="inventory.html" data-nav="inventory">Inventory</a></li>
+          <li><a href="services.html" data-nav="services">Services</a></li>
+          <li><a href="gallery.html" data-nav="gallery">Gallery</a></li>
+          <li><a href="blog.html" data-nav="blog">Journal</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-phone" href="tel:+18005550184">+1 (800) 555-0184</a>
+        <a class="btn btn--gold btn--sm magnetic" href="test-drive.html">Book a Test Drive</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+  </header>
+
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mm-links">
+      <li><a href="index.html"><span>01</span>Home</a></li>
+      <li><a href="inventory.html"><span>02</span>Inventory</a></li>
+      <li><a href="services.html"><span>03</span>Services</a></li>
+      <li><a href="gallery.html"><span>04</span>Gallery</a></li>
+      <li><a href="blog.html"><span>05</span>Journal</a></li>
+      <li><a href="about.html"><span>06</span>About</a></li>
+      <li><a href="contact.html"><span>07</span>Contact</a></li>
+    </ul>
+    <div class="mm-foot">
+      <a class="btn btn--gold btn--sm" href="test-drive.html" style="margin-top:26px;justify-self:start">Book a Test Drive</a>
+      <a href="tel:+18005550184">+1 (800) 555-0184</a>
+      <a href="mailto:concierge@aurummotors.com">concierge@aurummotors.com</a>
+    </div>
+  </div>
+
+
+  <main id="main">
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span>
+          <span aria-current="page">Book a Test Drive</span>
+        </nav>
+        <p class="kicker">Private Appointments</p>
+        <h1>Take the wheel. <em class="italic-gold gold-text">Take your time.</em></h1>
+        <p>Ninety minutes, one car, no showroom pressure. Choose a slot below and a client director will
+          confirm by phone within the hour. Bring your licence — we'll handle the rest.</p>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section">
+      <div class="container form-shell">
+        <div class="form-card" data-form-scope>
+          <p class="kicker">Reservation</p>
+          <h2 class="h-section" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:26px">Request your slot</h2>
+
+          <form class="form-grid" data-form novalidate>
+            <div class="field">
+              <label for="tdName">Full name <span class="req">*</span></label>
+              <input type="text" id="tdName" name="name" placeholder="Alexander Hart" autocomplete="name" required minlength="2">
+              <span class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg><span>Please enter your name.</span></span>
+            </div>
+
+            <div class="field">
+              <label for="tdEmail">Email <span class="req">*</span></label>
+              <input type="email" id="tdEmail" name="email" placeholder="you@example.com" autocomplete="email" required>
+              <span class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg><span>Enter a valid email address.</span></span>
+            </div>
+
+            <div class="field">
+              <label for="tdPhone">Phone <span class="req">*</span></label>
+              <input type="tel" id="tdPhone" name="phone" placeholder="+1 555 000 0000" autocomplete="tel" required>
+              <span class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg><span>Enter a valid phone number.</span></span>
+            </div>
+
+            <div class="field">
+              <label for="tdCar">Vehicle of interest</label>
+              <select id="tdCar" name="car" data-car-options>
+                <option value="">Any car — advise me</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="tdDate">Preferred date <span class="req">*</span></label>
+              <input type="date" id="tdDate" name="date" required>
+              <span class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg><span>Choose a date from today onwards.</span></span>
+            </div>
+
+            <div class="field" style="justify-content:flex-end">
+              <label>Showroom</label>
+              <input type="text" value="Beverly Hills · 1200 Aurum Blvd" readonly aria-readonly="true" style="color:var(--muted)">
+            </div>
+
+            <div class="field field--full">
+              <label>Preferred time <span class="req">*</span></label>
+              <div class="slot-grid">
+                <label class="slot"><input type="radio" name="time" value="09:00" required><span>09:00</span></label>
+                <label class="slot"><input type="radio" name="time" value="10:30"><span>10:30</span></label>
+                <label class="slot"><input type="radio" name="time" value="12:00"><span>12:00</span></label>
+                <label class="slot"><input type="radio" name="time" value="13:30"><span>13:30</span></label>
+                <label class="slot"><input type="radio" name="time" value="15:00"><span>15:00</span></label>
+                <label class="slot"><input type="radio" name="time" value="16:30"><span>16:30</span></label>
+              </div>
+              <span class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg><span>Choose a time slot.</span></span>
+            </div>
+
+            <div class="field field--full">
+              <label for="tdNotes">Anything we should prepare?</label>
+              <textarea id="tdNotes" name="notes" rows="4" placeholder="Preferred route, passenger, specific options you'd like demonstrated…"></textarea>
+            </div>
+
+            <div class="field field--full">
+              <label class="check">
+                <input type="checkbox" name="consent" required>
+                <span class="box" aria-hidden="true"></span>
+                <span class="label">I agree to be contacted about this appointment and accept the privacy policy.</span>
+              </label>
+              <span class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg><span>Please accept to continue.</span></span>
+            </div>
+
+            <div class="form-foot field--full">
+              <button class="btn btn--gold magnetic" type="submit">Request Appointment</button>
+              <p class="form-note">No deposit required. Confirmation within the hour, 09:00–19:00 PT.</p>
+            </div>
+          </form>
+
+          <div class="form-success" role="status">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>
+            <p><strong>Request received.</strong> A client director will call you shortly to confirm your slot. Check your inbox for the appointment summary.</p>
+          </div>
+        </div>
+
+        <aside class="info-panel">
+          <p class="kicker">How it works</p>
+          <h3>Ninety minutes, <em class="italic-gold">your way</em></h3>
+          <p style="font-size:.9rem;color:var(--muted)">No queues, no clipboard handovers. One car, one specialist, and a route we know you'll enjoy.</p>
+
+          <ol class="steps">
+            <li><strong style="color:var(--white)">Choose your car and slot.</strong> Tell us what you'd like to drive, or let us suggest something from the collection.</li>
+            <li><strong style="color:var(--white)">We confirm by phone.</strong> Your director secures the car, prepares it and sends directions and parking notes.</li>
+            <li><strong style="color:var(--white)">Drive.</strong> Showroom walkaround first, then a 45-minute route through the canyons and coast road.</li>
+            <li><strong style="color:var(--white)">Talk numbers only if you want.</strong> No obligation, no follow-up pressure. Coffee is on us either way.</li>
+          </ol>
+
+          <ul class="info-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21s-7-5.1-7-11a7 7 0 0 1 14 0c0 5.9-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span><strong>Showroom</strong>1200 Aurum Boulevard, Beverly Hills, CA 90210</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4.5-2 1.5a12 12 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z"/></svg>
+              <span><strong>Direct line</strong><a href="tel:+18005550184">+1 (800) 555-0184</a></span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+              <span><strong>Appointment hours</strong>Mon–Fri 09:00–19:00 · Sat 10:00–18:00</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.8-3.2 8-7.5 9.5-4.3-1.5-7.5-4.7-7.5-9.5V6L12 3Z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>
+              <span><strong>Fully insured</strong>Every test drive is covered by our dealer policy. Valid licence required.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Aurum Motors — home">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#c9a24b" stroke-opacity=".55"/>
+              <path d="M32 12 47 52h-7.4l-2.8-7.6H27.2L24.4 52H17L32 12Zm0 13.6-4.2 11.8h8.4L32 25.6Z" fill="#c9a24b"/>
+            </svg>
+            <span class="brand-text">Aurum<em>Motors</em></span>
+          </a>
+          <p>Beverly Hills' house of extraordinary machines. Buying, selling, financing and caring for the cars that define an era — since 1998.</p>
+          <div class="social-row">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m4 4 16 16M20 4 4 20"/></svg>
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10.5 9.3 5.2 2.7-5.2 2.7V9.3Z" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.6V17M8 7.6v.1M12 17v-3.8a2.3 2.3 0 0 1 4.6 0V17"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="inventory.html">Inventory</a></li>
+            <li><a href="test-drive.html">Book a Test Drive</a></li>
+            <li><a href="financing.html">Financing &amp; Trade-In</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Journal</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="inventory.html?brand=Ferrari">Ferrari Collection</a></li>
+            <li><a href="inventory.html?brand=Porsche">Porsche Collection</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Showroom</h3>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.1-7-11a7 7 0 0 1 14 0c0 5.9-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span>1200 Aurum Boulevard<br>Beverly Hills, CA 90210</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4.5-2 1.5a12 12 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z"/></svg>
+              <a href="tel:+18005550184">+1 (800) 555-0184</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>
+              <a href="mailto:concierge@aurummotors.com">concierge@aurummotors.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Aurum Motors. All rights reserved. Vehicle images are for illustrative purposes.</p>
+        <div class="footer-legal"><span>Privacy</span><span>Terms</span><span>Sitemap</span></div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox__btn lightbox__close" aria-label="Close viewer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+    </button>
+    <div class="lightbox__content"></div>
+    <p class="lightbox__caption"></p>
+  </div>
+
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
